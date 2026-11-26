@@ -52,21 +52,21 @@ Email: info@dpbennett.com.jm
                         icon="pi pi-images"
                         actionListener="#{energyLabelManager.openEnergyLabelBrowser}" 
                         process="@this" />   
-            
+
         </p:submenu>
-        
+
         <p:submenu label="Settings" 
                    rendered="#{systemManager.user.hasModule('energyLabelManager')}"
                    icon="pi pi-cog" >
-            
+
             <p:menuitem 
                 actionListener="#{energyLabelManager.openComplianceSettingsTab}" 
                 title="Show compliance settings" 
                 value="Compliance" 
                 icon="pi pi-check-square" />
-            
+
             <p:divider />
-            
+
             <p:menuitem 
                 actionListener="#{energyLabelManager.openEnergyEfficiencySettingsTab}" 
                 title="Show energy efficiency settings" 

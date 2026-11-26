@@ -10,7 +10,15 @@
             <from-outcome>labelDialog</from-outcome>
             <to-view-id>/label/labelDialog.xhtml</to-view-id>
         </navigation-case>
-    </navigation-rule>   
+    </navigation-rule> 
+    
+    <navigation-rule>
+        <from-view-id>/index-m.xhtml</from-view-id>
+        <navigation-case>
+            <from-outcome>labelDialog-m</from-outcome>
+            <to-view-id>/label/labelDialog-m.xhtml</to-view-id>
+        </navigation-case>
+    </navigation-rule>  
     
     <managed-bean>
         <managed-bean-name>energyLabelManager</managed-bean-name>
